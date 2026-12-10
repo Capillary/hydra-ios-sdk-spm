@@ -1,11 +1,11 @@
 Pod::Spec.new do |s|
   s.name             = 'HydraPushNotification'
-  s.version          = '1.10.8-beta.1'
+  s.version          = '1.10.8-beta.2'
   s.summary          = 'Push notification support for Hydra SDK.'
   s.homepage         = 'https://github.com/Capillary/hydra-ios-sdk-spm'
   s.license          = { :type => 'Proprietary', :text => 'Copyright Capillary, Inc. All rights reserved.' }
   s.authors          = 'Capillary, Inc.'
-  s.source           = { :http => 'https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8-beta.1/HydraPushNotification.zip', :sha256 => '0db22c45c3b33352beb96271023687155a5c3665559bcf43bdaa887c0a7d3ce2' }
+  s.source           = { :http => 'https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8-beta.2/HydraPushNotification.zip', :sha256 => '044f383ff43ec3acb8c323540491fb8754a19fbdeed671fb02861badfeb4b2ad' }
   s.ios.deployment_target = '15.6'
   s.swift_version    = '5.10'
 
