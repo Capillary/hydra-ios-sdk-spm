@@ -69,7 +69,10 @@ Capillary is a comprehensive customer engagement platform designed to help busin
 > **Note:** the minimum deployment target was raised from iOS 13.0 to **iOS 15.6** in 1.10.5. Apps still targeting iOS 13 or 14 must stay on the 1.7.x line.
 
 ## Available Frameworks
-Six frameworks are published. Each is a separate product, so you add only the ones you need — their dependencies come along automatically.
+Six frameworks are published. Each is a separate product, so you add only the ones you need.
+
+- **Swift Package Manager** resolves dependencies for you: each product already carries every framework its binary links against, so adding `HydraInboxUI` alone is enough.
+- **CocoaPods** does not. These podspecs are referenced by URL and are not published to the CocoaPods Trunk registry, so a `s.dependency` inside one cannot be resolved — you must declare a `:podspec =>` line for each dependency in the table below as well as for the framework you want.
 
 | Framework | Purpose | Depends on |
 |---|---|---|
@@ -97,7 +100,7 @@ Six frameworks are published. Each is a separate product, so you add only the on
 ```swift
 let package = Package(
     name: "<Project-name>",
-    platforms: [.iOS(.v15)],
+    platforms: [.iOS("15.6")],
     dependencies: [
         .package(
             url: "https://github.com/Capillary/hydra-ios-sdk-spm",
@@ -156,14 +159,21 @@ end
     - open YourProjectName.xcworkspace
 
 ### Import the SDK Frameworks
-To use the Hydra SDK in your project, import the necessary frameworks in your Swift files as required. For example:
+Import only the frameworks each target actually uses.
+
+In your **app** target:
 ```swift
 import HydraCore
 import HydraPushNotification
-import HydraPushNotificationServiceExtension
 import HydraInAppMessage
 import HydraInboxCore
 import HydraInboxUI
+```
+
+In your **Notification Service Extension** target:
+```swift
+import HydraCore
+import HydraPushNotificationServiceExtension
 ```
 
 ## Versioning Scheme
