@@ -13,11 +13,11 @@ let package = Package(
         .library(name: "HydraPushNotificationServiceExtension", targets: ["HydraPushNotificationServiceExtension", "HydraCore", "HydraPushNotification"])
     ],
     targets: [
-        .binaryTarget(name: "HydraCore", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.7/HydraCore.zip", checksum: "dffb68a75f6822011e475e6e471d7102aa5576d50f69e8e620141e7ce7939d20"),
-        .binaryTarget(name: "HydraInAppMessage", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.7/HydraInAppMessage.zip", checksum: "9eef108eb5eac1130d7bd048efc82490fd9be983717ec763a32cbc715436f444"),
-        .binaryTarget(name: "HydraInboxCore", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.7/HydraInboxCore.zip", checksum: "0901053e34f1c5b379e6dcdff1e5bae2441d10e1ca6ea55443cc97da2137e6c9"),
-        .binaryTarget(name: "HydraInboxUI", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.7/HydraInboxUI.zip", checksum: "bf54ec8e2fedd1fd43c09e1710b52660c0476c133651cfd521c389aee7d2f787"),
-        .binaryTarget(name: "HydraPushNotification", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.7/HydraPushNotification.zip", checksum: "a9273d8e1df3f38705270bfcff1af3ecd3efdeaf6fa50b469f1274c86577453d"),
-        .binaryTarget(name: "HydraPushNotificationServiceExtension", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.7/HydraPushNotificationServiceExtension.zip", checksum: "099f42e18a5de6ee91074219b3c663a99b5e9cf5a2087727bf7ce88c537ddbd0")
+        .binaryTarget(name: "HydraCore", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8/HydraCore.zip", checksum: "42f26ba0c0734016c3e0fc7a286a3d85e8b1300548104f037ef6d58207a98e65"),
+        .binaryTarget(name: "HydraInAppMessage", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8/HydraInAppMessage.zip", checksum: "3011677cc381ddb79090061b66617e3a6b46b1c1f7a27e860d1bb4478456556a"),
+        .binaryTarget(name: "HydraInboxCore", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8/HydraInboxCore.zip", checksum: "6d9b083c603b834ac40cbb46c916c934cb9c1c0cb61f66e6a04236c3ca6fba9b"),
+        .binaryTarget(name: "HydraInboxUI", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8/HydraInboxUI.zip", checksum: "fa17b5e05b5b14fd58957c4ffad383be964dac1c12492fb435459c2c2f6acdf2"),
+        .binaryTarget(name: "HydraPushNotification", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8/HydraPushNotification.zip", checksum: "390e971e5d5c015fc687dfdf8b0e4135984fc23b45701728833eda0f75cbc386"),
+        .binaryTarget(name: "HydraPushNotificationServiceExtension", url: "https://github.com/Capillary/hydra-ios-sdk-spm/releases/download/1.10.8/HydraPushNotificationServiceExtension.zip", checksum: "c1c013b575aeadace18bb865374632f95d15c06c629a4d53781a85066958ce2e")
     ]
 )
